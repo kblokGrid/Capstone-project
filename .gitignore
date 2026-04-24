@@ -1,0 +1,18 @@
+# System(Mac)
+.DS_Store
+
+# env variables (Hasła, klucze API )
+.env
+.env.local
+
+# dependencies(libraryies)
+node_modules/
+dist/
+build/
+venv/
+.venv/
+*.log
+
+# Database files
+*.sqlite
+*.db
